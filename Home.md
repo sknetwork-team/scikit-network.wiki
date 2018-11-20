@@ -1,9 +1,13 @@
 Scikit-Network is an open-source python package created at LINCS.
+
 [https://github.com/sknetwork-team/scikit-network]
 
 You are very welcome to participate and add your own graph algorithms.
 
-We just ask you yo follow some guidelines:
+We just ask you to follow some guidelines:
+
+### Getting Started
+[https://my-toy-package.readthedocs.io/en/latest/]
 
 ### Authorized external dependencies:
 * numpy
