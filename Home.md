@@ -1,8 +1,18 @@
-Welcome to the scikit-network wiki!
+Scikit-Network is an open-source python package created at LINCS.
+[https://github.com/sknetwork-team/scikit-network]
 
-# Ongoing projects
+You are very welcome to participate and add your own graph algorithms.
 
-* clustering
-* hierarchical clustering
+We just ask you yo follow some guidelines:
 
-# Variable naming
+### Authorized external dependencies:
+* numpy
+* scipy
+* numba if a pure python code is also provided
+
+### Coding style:
+* Object oriented programming with scikit-learn style: an algorithm is a class with a *fit* method.
+* PEP8 coding style (it is recommended to use Pycharm as an IDE)
+* Explicit variable names: *graph*, *node*, *edge*, *adjacency_matrix* or *adj_matrix*, *source*, *target*, *edge_weights*...
+
+TO BE CONTINUED
