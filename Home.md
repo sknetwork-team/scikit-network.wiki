@@ -14,7 +14,7 @@ We just ask you to follow some guidelines:
 
 ### Coding style:
 * Object oriented programming with [Scikit-learn](https://scikit-learn.org/stable/index.html) style: an algorithm is a class with a *fit* method.
-* [PEP8](https://www.python.org/dev/peps/pep-0008/) coding style (it is recommended to use Pycharm as an IDE)
+* [PEP8](https://www.python.org/dev/peps/pep-0008/) coding style (it is recommended to use [Pycharm Community](https://www.jetbrains.com/pycharm/) as an IDE)
 * Explicit variable names: *graph*, *node*, *edge*, *adjacency_matrix* or *adj_matrix*, *source*, *target*, *edge_weights*...
 
 TO BE CONTINUED
