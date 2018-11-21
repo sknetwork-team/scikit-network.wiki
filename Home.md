@@ -1,13 +1,11 @@
-Scikit-Network is an open-source python package created at LINCS.
-
-[https://github.com/sknetwork-team/scikit-network]
+Scikit-Network is an open-source python package created at [LINCS](https://www.lincs.fr/).
 
 You are very welcome to participate and add your own graph algorithms.
 
 We just ask you to follow some guidelines:
 
 ### Getting Started
-[https://my-toy-package.readthedocs.io/en/latest/]
+(A toy package)[https://my-toy-package.readthedocs.io/en/latest/] by François Durand
 
 ### Authorized external dependencies:
 * numpy
