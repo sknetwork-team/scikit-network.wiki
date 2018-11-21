@@ -8,9 +8,9 @@ We just ask you to follow some guidelines:
 [A toy package](https://my-toy-package.readthedocs.io/en/latest/) by François Durand
 
 ### Authorized external dependencies:
-* numpy
-* scipy
-* numba if a pure python code is also provided
+* [NumPy](http://www.numpy.org/)
+* [SciPy](https://www.scipy.org/)
+* [Numba](https://numba.pydata.org/) though a pure Python code is also provided
 
 ### Coding style:
 * Object oriented programming with scikit-learn style: an algorithm is a class with a *fit* method.
