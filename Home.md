@@ -17,4 +17,4 @@ We just ask you to follow some guidelines:
 * [PEP8](https://www.python.org/dev/peps/pep-0008/) coding style (it is recommended to use [Pycharm Community](https://www.jetbrains.com/pycharm/) as an IDE)
 * Explicit variable names: *graph*, *node*, *edge*, *adjacency_matrix* or *adj_matrix*, *source*, *target*, *edge_weights*...
 * [NumPy docstring](https://numpydoc.readthedocs.io/en/latest/format.html)
-* Reference style: Author name(s). Title. Venue, Year.
+* Reference style (APA): Author name(s) (year). Title. Journal / Proceedings / URL.
