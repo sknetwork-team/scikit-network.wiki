@@ -17,4 +17,12 @@ We just ask you to follow some guidelines:
 * [PEP8](https://www.python.org/dev/peps/pep-0008/) coding style (it is recommended to use [Pycharm Community](https://www.jetbrains.com/pycharm/) as an IDE)
 * Explicit variable names: *graph*, *node*, *edge*, *adjacency_matrix* or *adj_matrix*, *source*, *target*, *edge_weights*...
 * [NumPy docstring](https://numpydoc.readthedocs.io/en/latest/format.html)
-* Reference style (APA): Author name(s) (year). Title. Journal / Proceedings / URL.
+
+> node_weights: np.ndarray(dtype=float)<br>
+> vector of node weights
+
+* Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
+
+> Blondel, V. D., Guillaume, J. L., Lambiotte, R., & Lefebvre, E. (2008).<br>
+>     Fast unfolding of communities in large networks.<br>
+>     Journal of statistical mechanics: theory and experiment, 2008
