@@ -29,5 +29,3 @@ Doctest then handles the tests on its own.
 # Tips & Tricks
 
  * Make sure that the outputs of your tests do not vary from one machine to another when using doctest (especially if the output of your function is a NumPy array). For instance when running some command `f(x)`, you might expect `array([0,1,2])` as a result with a Linux machine as opposed to `array([0,1,2], dtype=int64)` on a Windows machine. This makes it difficult to define such a test with doctest. To circumvent this issue, consider using the following structure: `(f(x) == np.array([0,1,2])).all()` and expect `True` to be returned.
-
- * If you ever encounter an error such as `ImportError while importing test module '/home/travis/build/sknetwork-team/scikit-network/sknetwork/some_module/test/test_module.py'` resulting in the build failing on the homepage of the GitHub page, make sure each module has an `__init__.py` file attached.
