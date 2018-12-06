@@ -1,11 +1,11 @@
-Some of our algorithms take a graph adjacency matrix as entry in a [sparse.crs_matrix](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html) format.
+Some of our algorithms take a graph adjacency matrix as entry in a [sparse.csr_matrix](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html) format.
 
-It useful to understand how this format works in order to code basic graph routines:
+It is useful to understand how this format works in order to code basic graph routines:
 
 Assume you have instanciated a csr_matrix A representing the adjacency of the graph G = (V, E) with the usual triplet of _np.ndarray_:
-* `row = np.array([...])` of lenght |E|,
-* `col = np.array([...])` of lenght |E|,
-* `data = np.array([...])` of lenght |E|,
+* `row = np.array([...])` of length |E|,
+* `col = np.array([...])` of length |E|,
+* `data = np.array([...])` of length |E|,
 
 such that for any _k_ `A[row[k], col[k]] = data[k]`.
 
