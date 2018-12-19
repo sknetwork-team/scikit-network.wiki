@@ -1,9 +1,13 @@
+# Procedure
+
 There are many ways to make a release. They all consist in:
  * Updating all files mentioning the version number (ie. `HISTORY.rst`,`setup.cfg`,`sknetwork\__init__.py`)
  * Pushing those changes with a commit tag containing the new version number (for proper numbering see [François Durand's package](https://my-toy-package.readthedocs.io/en/latest/readme.html#during-the-life-of-your-package) )
  * Check that Travis builds and deploys to PyPI
 
 The most straightforward way is to follow [François Durand's instructions](https://my-toy-package.readthedocs.io/en/latest/readme.html#during-the-life-of-your-package).
+
+# Troubleshooting
 
 If Travis builds but does not deploy to PyPI, check the console output of the last build:
  * if Travis does not detect the commit tag, manually create a release on GitHub. This should prompt Travis to launch a new build and deploy
