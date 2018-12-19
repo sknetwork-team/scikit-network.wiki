@@ -10,9 +10,9 @@ Assume you have instanciated a csr_matrix A representing the adjacency of the gr
 such that for any _k_ `A[row[k], col[k]] = data[k]`.
 
 The csr_matrix has instanciated three main attributes:
-* `indptr = np.array([...])` of lenght |V|+1,
-* `indices = np.array([...])` of lenght |E|,
-* `data = np.array([...])` of lenght |E|.
+* `indptr = np.array([...])` of length |V|+1,
+* `indices = np.array([...])` of length |E|,
+* `data = np.array([...])` of length |E|.
 
 _indices_ and _data_ have the same elements as the arguments _col_ and _data_ but sorted such that:
 * `indices[indptr[i]:indptr[i+1]]` are the neighbors of node _i_,
