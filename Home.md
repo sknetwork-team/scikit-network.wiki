@@ -25,4 +25,4 @@ We just ask you to follow some guidelines:
 
 > Blondel, V. D., Guillaume, J. L., Lambiotte, R., & Lefebvre, E. (2008).<br>
 >     Fast unfolding of communities in large networks.<br>
->     Journal of statistical mechanics: theory and experiment, 2008
+>     Journal of statistical mechanics: theory and experiment.
