@@ -18,11 +18,12 @@ We just ask you to follow some guidelines:
 * Explicit variable names: *graph*, *node*, *edge*, *adjacency_matrix* or *adj_matrix*, *source*, *target*, *edge_weights*...
 * [NumPy docstring](https://numpydoc.readthedocs.io/en/latest/format.html)
 
-Function or class description should begin with a imperative form or a noun.
-
-> Cluster nodes of the graph.<br>
 > node_weights: np.ndarray(dtype=float)<br>
 > vector of node weights
+
+Function or class description should begin with a imperative form or a noun.
+
+> Cluster nodes of the graph.
 
 * Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
 
