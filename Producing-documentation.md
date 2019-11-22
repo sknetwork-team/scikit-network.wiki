@@ -6,7 +6,7 @@ The documentation written in scikit-network can be roughly divided into three pa
  * tutorials aimed at providing users with examples of how to use the package
  * reStructuredText (RST) files which define how the final documentation is structured
 
-The documentation is generated using [Sphinx](https://www.sphinx-doc.org/en/master/) (1.8.5 version) with the [ReadTheDocs theme](https://pypi.org/project/sphinx-rtd-theme/) and [nbsphinx](https://github.com/spatialaudio/nbsphinx/) for the tutorials.
+The documentation is generated using [Sphinx](https://www.sphinx-doc.org/en/master/) with the [ReadTheDocs theme](https://pypi.org/project/sphinx-rtd-theme/) and [nbsphinx](https://github.com/spatialaudio/nbsphinx/) for the tutorials.
 
 ## Docstrings
 
