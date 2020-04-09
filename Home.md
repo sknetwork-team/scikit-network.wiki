@@ -5,7 +5,7 @@ You are very welcome to participate and add your own graph algorithms.
 We just ask you to follow some guidelines:
 
 ### Getting Started
-[A toy package](https://my-toy-package.readthedocs.io/en/latest/) by François Durand
+[A toy package](https://package-helper.readthedocs.io/en/latest/) by François Durand
 
 ### Allowed external dependencies
 * [NumPy](http://www.numpy.org/)
