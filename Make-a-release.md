@@ -2,10 +2,10 @@
 
 There are many ways to make a release. They all consist in:
  * Updating all files mentioning the version number (ie. `HISTORY.rst`,`setup.cfg`,`sknetwork\__init__.py`)
- * Pushing those changes with a commit tag containing the new version number (for proper numbering see [François Durand's package](https://my-toy-package.readthedocs.io/en/latest/readme.html#during-the-life-of-your-package) )
+ * Pushing those changes with a commit tag containing the new version number (for proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/) )
  * Check that Travis builds and deploys to PyPI
 
-The most straightforward way is to follow [François Durand's instructions](https://my-toy-package.readthedocs.io/en/latest/readme.html#during-the-life-of-your-package).
+The most straightforward way is to follow [François Durand's instructions](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
 
 Additionally, after updating all RST files and before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
  * Create a source distribution by entering `python setup.py sdist` in a terminal
