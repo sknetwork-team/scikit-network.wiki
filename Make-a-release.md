@@ -1,17 +1,17 @@
 # Procedure
 
+After updating all RST files and before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
+ * Create a source distribution by entering `python setup.py sdist` in a terminal
+ * Check the distribution with Twine (to be installed) with `twine check dist/*`
+
+This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
+
 There are many ways to make a release. They all consist in:
  * Updating all files mentioning the version number (ie. `HISTORY.rst`,`setup.cfg`,`sknetwork\__init__.py`)
  * Pushing those changes with a commit tag containing the new version number (for proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/) )
  * Check that Travis builds and deploys to PyPI
 
 The most straightforward way is to follow [François Durand's instructions](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
-
-Additionally, after updating all RST files and before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
- * Create a source distribution by entering `python setup.py sdist` in a terminal
- * Check the distribution with Twine (to be installed) with `twine check dist/*`
-
-This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
 # Troubleshooting
 
