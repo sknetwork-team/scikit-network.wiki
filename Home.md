@@ -10,7 +10,7 @@ We just ask you to follow some guidelines:
 ### Allowed external dependencies
 * [NumPy](http://www.numpy.org/)
 * [SciPy](https://www.scipy.org/)
-* [Numba](https://numba.pydata.org/) 
+* [Cython](https://cython.org/) 
 
 ### Coding style
 * Object oriented programming with [Scikit-learn](https://scikit-learn.org/stable/index.html) style: an algorithm is a class with a *fit* method.
