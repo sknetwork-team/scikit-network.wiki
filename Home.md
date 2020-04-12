@@ -38,3 +38,7 @@ We just ask you to follow some guidelines:
 ### Tests
 
 * Each function or class must be tested.
+
+### Tutorials
+
+* The main modules should be illustrated by a **Jupyter notebook**.
