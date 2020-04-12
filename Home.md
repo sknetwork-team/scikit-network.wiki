@@ -13,14 +13,23 @@ We just ask you to follow some guidelines:
 * Object oriented programming with [Scikit-learn](https://scikit-learn.org/stable/index.html) style: an algorithm is a class with a *fit* method.
 * [PEP8](https://www.python.org/dev/peps/pep-0008/) coding style (it is recommended to use [Pycharm Community](https://www.jetbrains.com/pycharm/) as an IDE)
 * Explicit inputs / outputs: *adjacency*, *biadjacency*, *labels*, *scores*, etc.
+
+### Documentation
 * [NumPy docstring](https://numpydoc.readthedocs.io/en/latest/format.html)
 
 > labels: np.ndarray(dtype=int)<br>
 > vector of labels
 
-Function or class description should begin with a imperative form or a noun.
+* The description of each function or class should begin with a verb (imperative form) or a noun.
 
 > Cluster nodes of the graph.
+
+* The description of each function or class should include an example, in the following form:
+
+> imports
+> algo
+> data
+> output
 
 * Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
 
