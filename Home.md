@@ -26,9 +26,9 @@ We just ask you to follow some guidelines:
 
 * The description of each function or class should include an example, in the following form:
 
-> imports
-> algo
-> data
+> imports<br>
+> algo<br>
+> data<br>
 > output
 
 * Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
