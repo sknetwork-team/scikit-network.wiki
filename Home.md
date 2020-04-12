@@ -20,11 +20,11 @@ We just ask you to follow some guidelines:
 > labels: np.ndarray(dtype=int)<br>
 > vector of labels
 
-* The description of each function or class should begin with a verb (imperative form) or a noun.
+* The **description** of each function or class should begin with a verb (imperative form) or a noun.
 
 > Cluster nodes of the graph.
 
-* The description of each function or class should include an example, in the following form:
+* The description of each function or class should include an **example**, in the following form:
 
 > imports<br>
 > algo<br>
