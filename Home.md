@@ -17,8 +17,7 @@ We just ask you to follow some guidelines:
 ### Documentation
 * [NumPy docstring](https://numpydoc.readthedocs.io/en/latest/format.html)
 
-> labels: np.ndarray(dtype=int)<br>
-> vector of labels
+> labels: np.ndarray
 
 * The **description** of each function or class should begin with a verb (imperative form) or a noun.
 
