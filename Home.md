@@ -34,3 +34,7 @@ We just ask you to follow some guidelines:
 * Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
 
 > Blondel, V. D., Guillaume, J. L., Lambiotte, R., & Lefebvre, E. (2008). Fast unfolding of communities in large networks. Journal of statistical mechanics: theory and experiment.
+
+### Tests
+
+* Each function or class must be tested.
