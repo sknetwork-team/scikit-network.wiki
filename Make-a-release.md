@@ -22,4 +22,4 @@ If Travis builds but does not deploy to PyPI, check the console output of the la
 
 If Travis starts to deploy but fails, make sure you have valid credentials for PyPI deployment. If not, ask an owner (nicely).
 
-If you need to make a new tagged commit, you may add a tag to any commit. Make sure you push again after adding that tag. You can check if a commit is tagged on Travis by checking the icon next to the build number ('#XXXX received/passed/...').
+If you need to make a new tagged commit, you may add a tag to any commit. Make sure you push again after adding that tag. You can check if a commit is tagged on Travis by checking the icon next to the build number (`#XXXX received/passed/...`).
