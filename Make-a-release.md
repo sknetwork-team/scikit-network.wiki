@@ -6,9 +6,10 @@ After updating all RST files and before pushing a commit tag, you may check whet
 
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
-There are many ways to make a release. They all consist in:
- * Updating `HISTORY.rst` with the new version
- * Pushing those changes with a commit tag containing the new version number (for proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/) )
+To make a release:
+ * Update `HISTORY.rst` with the new version
+ * Use `bumpversion` to change the version number (`X.Y.Z`). Use `major` (respectively `minor` and patch) to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/).
+
  * Check that Travis builds and deploys to PyPI
 
 The most straightforward way is to follow [François Durand's instructions](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
