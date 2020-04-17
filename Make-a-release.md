@@ -8,7 +8,7 @@ This should mark the checks as passed and will display an error otherwise. See [
 
 To make a release:
  * Update `HISTORY.rst` with the new version
- * Use `bumpversion` to change the version number (`X.Y.Z`). Use `major` (respectively `minor` and `patch`) to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/).
+ * Use `bumpversion` to change the version number (`X.Y.Z`). Use `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/).
 
  * Check that Travis builds and deploys to PyPI
 
