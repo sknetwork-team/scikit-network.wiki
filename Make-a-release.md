@@ -12,6 +12,8 @@ To make a release, checkout on the master branch (make a pull request if you nee
 
  * Check that Travis builds and deploys to PyPI
 
+ * Be nice and create a pull request from master to develop afterwards :)
+
 The most straightforward way is to follow [François Durand's instructions](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
 
 # Troubleshooting
