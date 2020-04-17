@@ -6,7 +6,7 @@ After updating all RST files and before pushing a commit tag, you may check whet
 
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
-To make a release:
+To make a release, checkout on the master branch (make a pull request if you need to):
  * Update `HISTORY.rst` with the new version
  * Use `bumpversion` to change the version number (`X.Y.Z`). Type `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) in a terminal to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/).
 
