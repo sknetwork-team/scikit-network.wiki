@@ -21,7 +21,7 @@ This should mark the checks as passed and will display an error otherwise. See [
 
  11. Be nice and create a pull request from master to develop afterwards :)
 
-Inspired by [My Toy Package](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
+See [Package Helper](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package) for more details.
 
 # Troubleshooting
 
