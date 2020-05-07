@@ -5,21 +5,21 @@ To make a release :
  3. Checkout on the master branch.
  4. Update `HISTORY.rst` with the new version
  5. Commit and push.
- 7. Use `bumpversion` to change the version number (`X.Y.Z`). Type `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) in a terminal to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). This creates a tag and commits on Git. For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/). Do not push yet!
+ 6. Use `bumpversion` to change the version number (`X.Y.Z`). Type `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) in a terminal to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). This creates a tag and commits on Git. For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/). Do not push yet!
 
- 8. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
+ 7. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
    * Create a source distribution by entering `python setup.py sdist` in a terminal
    * Check the distribution with Twine (to be installed) with `twine check dist/*`
- 9. If the wheels passed inspection, push the created commit.
- 10. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number (it should be a tag rather than a node shape, see the Troubleshooting section).
+ 8. If the wheels passed inspection, push the created commit.
+ 9. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number (it should be a tag rather than a node shape, see the Troubleshooting section).
 
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
- 11. Check that Travis builds and deploys to PyPI
+ 10. Check that Travis builds and deploys to PyPI
 
- 12. Draft a new release on GitHub (go to Releases then Draft a new release)
+ 11. Draft a new release on GitHub (go to Releases then Draft a new release)
 
- 13. Be nice and create a pull request from master to develop afterwards :)
+ 12. Be nice and create a pull request from master to develop afterwards :)
 
 See [Package Helper](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package) for more details.
 
