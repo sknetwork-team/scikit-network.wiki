@@ -6,6 +6,7 @@ To make a release :
  4. Update `HISTORY.rst` with the new version
  5. Commit and push.
  7. Use `bumpversion` to change the version number (`X.Y.Z`). Type `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) in a terminal to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). This creates a tag and commits on Git. For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/). Do not push yet!
+
  8. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
    * Create a source distribution by entering `python setup.py sdist` in a terminal
    * Check the distribution with Twine (to be installed) with `twine check dist/*`
