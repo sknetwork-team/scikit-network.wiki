@@ -11,7 +11,7 @@ To make a release :
    * Check the distribution with Twine (to be installed) with `twine check dist/*`
 
  9. If the wheels passed inspection, push the created commit.
- 10. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number (it should be a tag rather than a node shape).
+ 10. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number (it should be a tag rather than a node shape, see the Troubleshooting section).
 
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
