@@ -9,7 +9,6 @@ To make a release :
  8. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
    * Create a source distribution by entering `python setup.py sdist` in a terminal
    * Check the distribution with Twine (to be installed) with `twine check dist/*`
-
  9. If the wheels passed inspection, push the created commit.
  10. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number (it should be a tag rather than a node shape, see the Troubleshooting section).
 
