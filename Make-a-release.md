@@ -6,7 +6,7 @@ To make a release :
  4. Update `HISTORY.rst` with the new version
  5. Commit and push.
 
- 6. After updating all RST files and before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
+ 6. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
    * Create a source distribution by entering `python setup.py sdist` in a terminal
    * Check the distribution with Twine (to be installed) with `twine check dist/*`
 
