@@ -4,7 +4,7 @@ Thank you very much! Every little bit of help is greatly appreciated!
 
 The most straightforward way is to make a pull request, be it for fixing a bug or introducing a new feature.
 
-To ensure that the code you wrote fits nicely within the package, here are a few guidelines that you should follow.
+To ensure that the code you wrote fits nicely within the package, here are a few guidelines that you must follow.
 
 ## Find where to put your code
 
