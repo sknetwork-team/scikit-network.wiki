@@ -36,3 +36,6 @@ Any code must be accompanied by relevant tests (relevance being mostly asserted 
 
 Look at the Wiki's "Designing tests" section for more information.
 
+## Anything else?
+
+If you have issues or interrogations, search through the Wiki as we gather some tips for specific development issues there. If your problems persist, raise an issue.
