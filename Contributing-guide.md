@@ -14,7 +14,7 @@ If you are implementing tests, please note that the `/tests` folder is not the p
 
 ## Get the right API
 
-_scikit-network_ (mostly) uses _scikit-learn_-like API. That is, algorithms are objects offering a `fit` method for the data. Look at classes such as `sknetwork.ranking.Katz` if you are unsure how to proceed. Note that the base mixins (e.g. `BaseRanking`) make it possible to derive the `fit_transform` method from a valid object so you do not have to implement it yourself (it thus also makes it possible to somewhat validate your API).
+_scikit-network_ (mostly) uses a _scikit-learn_-like API. That is, algorithms are objects offering a `fit` method for the data. Look at classes such as `sknetwork.ranking.Katz` if you are unsure how to proceed. Note that the base mixins (e.g. `BaseRanking`) make it possible to derive the `fit_transform` method from a valid object so you do not have to implement it yourself (it thus also makes it possible to somewhat validate your API).
 
 As a general rule of thumb, all objects in a given submodule must offer the same API.
 
