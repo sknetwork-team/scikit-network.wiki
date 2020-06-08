@@ -33,3 +33,7 @@ RST files define what is included in the final documentation. In particular:
 To build the docs from PyCharm see [François Durand's package](https://my-toy-package.readthedocs.io/en/latest/readme.html#add-a-run-configuration-for-sphinx).
 
 Additionally, you might add the `-E` flag in the options field of your configuration to have PyCharm clean (i.e. remove previous builds) the docs before a new build is started. This prevents issues with toctrees updates.
+
+## Tips
+
+Should you want to make an table in rST files, we recommend using a table generator (such as [this one](https://www.tablesgenerator.com/text_tables) ) as making them manually can be quite a hassle.
