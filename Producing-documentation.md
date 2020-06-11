@@ -36,4 +36,4 @@ Additionally, you might add the `-E` flag in the options field of your configura
 
 ## Tips
 
-Should you want to make an table in rST files, we recommend using a table generator (such as [this one](https://www.tablesgenerator.com/text_tables) ) as making them manually can be quite a hassle.
+Should you want to make a table in rST files, we recommend using a table generator (such as [this one](https://www.tablesgenerator.com/text_tables)) as making them manually can be quite a hassle.
