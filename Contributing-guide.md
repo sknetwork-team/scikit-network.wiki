@@ -30,6 +30,9 @@ Additionally, you may produce a tutorial in the form of a [JuPyter](https://jupy
 
 Look at the Wiki's "Producing documentation" section for more information.
 
+## Use the right variable names
+
+Some common objects should be denoted by the same name across the whole package for consistency, see the dedicated Wiki page.
 ## Design tests
 
 Any code must be accompanied by relevant tests (relevance being mostly asserted by the coverage metric).
