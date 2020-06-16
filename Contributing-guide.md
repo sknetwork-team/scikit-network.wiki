@@ -32,7 +32,7 @@ Look at the Wiki's "Producing documentation" section for more information.
 
 ## Use the right variable names
 
-Some common objects should be denoted by the same name across the whole package for consistency, see the dedicated Wiki page.
+Some common objects should be denoted by the same name across the whole package for consistency, see the [dedicated Wiki page](https://github.com/sknetwork-team/scikit-network/wiki/Preferred-variable-names).
 ## Design tests
 
 Any code must be accompanied by relevant tests (relevance being mostly asserted by the coverage metric).
