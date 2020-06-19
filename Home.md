@@ -41,3 +41,7 @@ We just ask you to follow some guidelines:
 ### Tutorials
 
 * The main modules should be illustrated by a **Jupyter notebook**.
+
+### Notice
+
+Note that throughout the Wiki, some commands use `python` and `pip` but, depending on your machine's configuration, you might have to use `python3` and `pip3`.
