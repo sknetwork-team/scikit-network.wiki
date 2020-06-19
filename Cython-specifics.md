@@ -2,9 +2,13 @@
 
 [Cython](https://cython.readthedocs.io/en/latest/) makes it possible to generate C/C++ code from Python-like syntax (in `.pyx` files). It is thus not necessary for the user to have Cython on their machine as long as their platform has wheels available for it (ie. skn can be pip installed). In case no wheel is available (and for developers), installing from source code requires Cython and a C/C++ compiler.
 
-## Cython compilation with linux
+## Cython compilation with Linux
 
 Make sure you have the g++ package installed : `sudo apt-get install g++`.
+
+## Cython compilation with Windows
+
+Make sure you have the Visual Studio Tools installed (the link is given in the error if it is not present).
 
 # Generating C code with Cython and compiling it
 
