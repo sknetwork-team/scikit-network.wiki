@@ -21,3 +21,7 @@ Compilation requires to have a compiler installed on your machine (GCC/G++ on Li
 # Parallelization
 
 Cython-based parallelisation relies on [OpenMP](https://www.openmp.org). Most Linux installations ship with compatible compilers. MacOS requires additional installations (see relevant links [here](https://stackoverflow.com/questions/43555410/enable-openmp-support-in-clang-in-mac-os-x-sierra-mojave?rq=1) and [here](https://stackoverflow.com/questions/41292059/compiling-cython-with-openmp-support-on-osx)). Windows seems a bit trickier as no free OpenMP-compatible compiler is available at the moment.
+
+# Standard libraries from C/C++
+
+Some elements of the standard libraries can be found in Cython, see [this](https://github.com/cython/cython/tree/master/Cython/Includes/libc) and [this](https://github.com/cython/cython/tree/master/Cython/Includes/libcpp).
