@@ -22,7 +22,7 @@ You can then run the configuration by selecting it in the field next to the gree
 
 ## Doc configuration
 
-A clean way to build the doc is through a PyCharm configuration: in the 'Run' menu, go to 'Edit configurations' and add a Pytest task (click the '+' icon in the top-left corner > Python doc > sphinx task. Enter the following arguments: 
+A clean way to build the doc is through a PyCharm configuration: in the 'Run' menu, go to 'Edit configurations' and add a Pytest task (click the '+' icon in the top-left corner > Python doc > sphinx task). Enter the following arguments: 
 
  * Command: `html`
 
