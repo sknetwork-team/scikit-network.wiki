@@ -33,11 +33,16 @@ Look at the Wiki's "Producing documentation" section for more information.
 ## Use the right variable names
 
 Some common objects should be denoted by the same name across the whole package for consistency, see the [dedicated Wiki page](https://github.com/sknetwork-team/scikit-network/wiki/Preferred-variable-names).
-## Design tests
+## Design tests and check coverage
 
 Any code must be accompanied by relevant tests (relevance being mostly asserted by the coverage metric).
 
-Look at the Wiki's "Designing tests" section for more information.
+Look at the Wiki's [*Designing tests* section](https://github.com/sknetwork-team/scikit-network/wiki/Designing-tests) for more information.
+
+In order to check the coverage of your branch, you can either:
+ * make a pull request and wait for Travis and Codecov to process your commit (can be quite long). Then, if your code passed the tests, Codecov should comment in your pull request.
+
+ * run `py.test --cov --doctest-modules sknetwork/` in your terminal.
 
 ## Anything else?
 
