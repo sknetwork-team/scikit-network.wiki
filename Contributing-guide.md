@@ -44,6 +44,18 @@ In order to check the coverage of your branch, you can either:
 
  * run `py.test --cov --doctest-modules sknetwork/` in your terminal.
 
+## Use minimal dependencies
+
+The package has only two dependencies as long as it is `pip`-installed:
+* [NumPy](http://www.numpy.org/)
+* [SciPy](https://www.scipy.org/)
+
+Compiling from source requires [Cython](https://cython.org/) and a compiler.
+
+Thus, these three packages, along with the standard Python library, are the only packages that should be used inside your code.
+
+However, in the tutorials, you might use any of the packages listed in `requirements_dev.txt`. If you feel you need other packages in the tutorials, please make it clear in your pull request.
+
 ## Anything else?
 
 If you have issues or interrogations, search through the Wiki as we gather some tips for specific development issues there. If your problems persist, raise an issue.
