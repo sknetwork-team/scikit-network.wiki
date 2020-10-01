@@ -12,6 +12,23 @@ The documentation is generated using [Sphinx](https://www.sphinx-doc.org/en/mast
 
 Docstrings are written in the Python files themselves, following [Numpy docstring](https://numpydoc.readthedocs.io/en/latest/format.html) guidelines.
 
+> labels: np.ndarray
+
+* The **description** of each function or class should begin with a verb (imperative form) or a noun.
+
+> Cluster nodes of the graph.
+
+* The description of each function or class should include an **example**, in the following form:
+
+> imports<br>
+> algo<br>
+> data<br>
+> output
+
+* Reference style: [APA](https://en.wikipedia.org/wiki/APA_style)
+
+> Blondel, V. D., Guillaume, J. L., Lambiotte, R., & Lefebvre, E. (2008). Fast unfolding of communities in large networks. Journal of statistical mechanics: theory and experiment.
+
 ## Tutorials
 
 Tutorials are Jupyter notebooks. Before pushing any changes to a tutorial make sure you made actual changes to it (merely running the notebook might trigger Git to stage it) and that you left no blank cell at the end of the file.
