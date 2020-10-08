@@ -25,3 +25,9 @@ Cython-based parallelisation relies on [OpenMP](https://www.openmp.org). Most Li
 # Standard libraries from C/C++
 
 Some elements of the standard libraries can be found in Cython, see [this](https://github.com/cython/cython/tree/master/Cython/Includes/libc) and [this](https://github.com/cython/cython/tree/master/Cython/Includes/libcpp).
+
+# Tips
+
+* Keep the Cython code as short as possible. If you have some of your code in `algo.py` and some in `algo_core.pyx`, try to put as many things as possible in the first file. This will make code review more easy and reduce the probability of bugs or mistakes. In this end, your Cython code usually encapsulates only a `for` loop.
+* Remove calls to external dependencies such as `numpy`. A numpy array as input is interpreted as a `MemoryView` by Cython, no need to make the conversion in the `.pyx` file. If your final output is also a numpy array, simply call `np.asarray(output)` in the `.py` file.
+* If your Cython output is a `libcpp.vector` object, it will be interpreted as a list in the `.py` file.
