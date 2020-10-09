@@ -1,4 +1,4 @@
-*scikit-network* is an open-source python package created at [LINCS](https://www.lincs.fr/).
+*scikit-network* is an open-source python package created at [Télécom Paris](https://www.telecom-paris.fr/en/home) and [LINCS](https://www.lincs.fr/).
 
 This Wiki aims at providing developers with the tools for contributing and maintaining this package.
 
