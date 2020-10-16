@@ -12,9 +12,9 @@ To have a clean setup, you might want to setup a virtual environment for the pac
 
 ## Test configuration
 
-A clean way to launch your tests is through a PyCharm configuration: in the 'Run' menu, go to 'Edit configurations' and add a Pytest task (click the '+' icon in the top-left corner > Python tests > pytest. 
+A clean way to launch your tests is through a PyCharm configuration: in the 'Run' menu, go to 'Edit configurations' and add a Pytest task (click the '+' icon in the top-left corner > Python tests > pytest). 
 
-Remember to add '--doctest-modules' in the additional arguments for the d'octets to run.
+Remember to add '--doctest-modules' in the additional arguments for the doctests to run.
 
 If you want to make a configuration for a specific submodule, select 'Module Name' in target and enter the submodule name underneath (e.g. `sknetwork.data`)
 
