@@ -19,11 +19,11 @@ Such tests are defined using the `unittest.TestCase` object.
 Examples should be located in the doc next to the function at stake, using the doctest package.
 
 Examples mainly consist of a copy of a console output:
-
+```python
     >>> a = 1              # defining variables
     >>> print(a)           # test input
     1                      # expected output
-
+```
 Doctest then handles the tests on its own.
 
 # Tips & Tricks
