@@ -44,7 +44,7 @@ In order to check the coverage of your branch, you can either:
 
  * run `py.test --cov --doctest-modules sknetwork/` in your terminal.
 
-## Use minimal dependencies
+## Make the right imports
 
 The package has only two dependencies as long as it is `pip`-installed:
 * [NumPy](http://www.numpy.org/)
@@ -52,9 +52,13 @@ The package has only two dependencies as long as it is `pip`-installed:
 
 Compiling from source requires [Cython](https://cython.org/) and a compiler.
 
-Thus, these three packages, along with the standard Python library, are the only packages that should be used inside your code.
+Thus, these three packages, along with the standard Python library, are the only external packages that should be used inside your code.
 
 However, in the tutorials, you might use any of the packages listed in `requirements_dev.txt`. If you feel you need other packages in the tutorials, please make it clear in your pull request.
+
+Apart from the previously mentioned packages, it is encouraged to reuse functions already implemented in _scikit-network_. 
+
+**N.B.:** Except when writing tests, any import of _scikit-network_ functions should be done at the file level rather than the module level (e.g. write `from sknetwork.linalg.normalization import normalize` instead of `from sknetwork.linalg import normalize`). Most circular import errors stem from such mistakes.
 
 ## Anything else?
 
