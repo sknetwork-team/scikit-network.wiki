@@ -2,7 +2,7 @@ Want to contribute to _scikit-network_?
 
 Thank you very much! Every little bit of help is greatly appreciated!
 
-The most straightforward way is to make a pull request, be it for fixing a bug or introducing a new feature.
+The most straightforward way is to make a [pull request](https://github.com/sknetwork-team/scikit-network/wiki/Make-a-pull-request), be it for fixing a bug or introducing a new feature.
 
 To ensure that the code you wrote fits nicely within the package, here are a few guidelines that you must follow.
 
