@@ -2,7 +2,7 @@ Whenever, some unexpected errors occur (especially on CI builds), one of the fir
 
  - the packages described in `requirements_dev.txt`
  - the requirements in `setup.py`
- - the hardcoded packages in the `travis.yml`
+ - the hardcoded packages in the workflows under `.github/workflows`
  - some unversioned dependencies can also be found in `docs/conf.py`
 
 Make sure that those packages are compatible with the Python versions for which wheels are built.
