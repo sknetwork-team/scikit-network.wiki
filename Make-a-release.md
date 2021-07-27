@@ -1,7 +1,7 @@
 # Procedure
 To make a release :
  1. Merge everything you need into develop. Make sure it passes the tests.
- 2. Merge develop into master. Make sure it passes the tests.
+ 2. Merge develop into master. Make sure it passes the tests and that the wheels build properly, this is the last step before the release where the whole code is tested!
  3. Checkout on the master branch.
  4. Update `HISTORY.rst` with the new version
  5. Commit and push.
