@@ -14,9 +14,9 @@ To make a release :
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
  8. If the wheels passed inspection, push the created commit.
- 9. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number on Travis (it should be a tag rather than a node shape, see the Troubleshooting section).
+ 9. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number on GitHub Actions (it should be a tag rather than a node shape, see the Troubleshooting section).
 
- 10. Check that Travis builds and deploys to PyPI
+ 10. Check that GitHub Actions builds and deploys to PyPI
 
  11. Draft a new release on GitHub (go to Releases then Draft a new release)
 
