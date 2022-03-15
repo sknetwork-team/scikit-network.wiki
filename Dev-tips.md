@@ -8,7 +8,7 @@ If you have any "Permission denied errors" on Windows at some point. Have a look
 
 ## Setting up your environment
 
-To have a clean setup, you might want to setup a virtual environment for the package. In PyCharm, go to the Preferences/Parameters > Project Interpreter > click on the wheel > Add > create an env (Python 3.6 and up). Remember to install the requirements afterwards (`pip install -r requirements_dev.txt`).
+To have a clean setup, you might want to setup a virtual environment for the package. In PyCharm, go to the Preferences/Parameters > Project Interpreter > click on the wheel > Add > create an env (Python 3.7 and up). Remember to install the requirements afterwards (`pip install -r requirements_dev.txt`).
 
 ## Test configuration
 
