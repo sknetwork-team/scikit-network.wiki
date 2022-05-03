@@ -2,8 +2,8 @@
 To make a release :
  1. Merge everything you need into develop. Make sure it passes the tests.
  2. Update `HISTORY.rst` with the new release.
- 3. Merge develop into master. Make sure it passes the tests on GitHub Actions and that the wheels build properly, this is the last step before the release where the whole code is tested!
- 4. Checkout on the master branch.
+ 3. Checkout on the master branch.
+ 4. Merge develop into master. Make sure it passes the tests on GitHub Actions and that the wheels build properly, this is the last step before the release where the whole code is tested!
  5. Use `bumpversion` to change the version number (`X.Y.Z`). Type `bumpversion major` (respectively `bumpversion  minor` and `bumpversion patch`) in a terminal to make a major release (respectively minor release and patch) ie. `X+1.Y.Z` (respectively `X.Y+1.Z` and `X.Y.Z+1`). This creates a tag and commits on Git. For proper numbering see [the associated PEP](https://www.python.org/dev/peps/pep-0440/). Do not push yet!
 
  6. Before pushing a commit tag, you may check whether PyPI will be able to render the package description. To do so:
