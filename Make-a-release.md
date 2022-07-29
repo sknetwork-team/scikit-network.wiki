@@ -13,7 +13,7 @@ To make a release :
 This should mark the checks as passed and will display an error otherwise. See [this link](https://packaging.python.org/guides/making-a-pypi-friendly-readme/#validating-restructuredtext-markup) for more information.
 
  7. If the wheels passed inspection, push the created commit.
- 8. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number on GitHub Actions (the name of the tag should be displayed rather than the name of the branch, see the Troubleshooting section).
+ 8. Make sure the tag is pushed as well. To see if the tag is pushed, look at the icon next to the build number on GitHub Actions. The name of the tag should be displayed (v.x.x.x) rather than the name of the branch (master). See the Troubleshooting section if that is not the case.
 
  9. Check that GitHub Actions builds and deploys to PyPI.
 
