@@ -1,4 +1,4 @@
-Some of our algorithms take a graph adjacency matrix as entry in a [sparse.csr_matrix](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html) format.
+Our algorithms typically take an adjacency matrix in a [sparse CSR](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html) format as entry .
 
 It is useful to understand how this format works in order to code basic graph routines:
 
