@@ -19,7 +19,7 @@ This should mark the checks as passed and will display an error otherwise. See [
 
  10. Draft a new release on GitHub (go to Releases then Draft a new release).
 
- 11. Make a pull request from master to develop.
+ 11. Merge master to develop.
 
 See [Package Helper](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package) for more details.
 
