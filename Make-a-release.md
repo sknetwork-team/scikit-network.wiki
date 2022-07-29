@@ -17,7 +17,7 @@ This should mark the checks as passed and will display an error otherwise. See [
 
  9. Check that GitHub Actions builds and deploys to PyPI.
 
- 10. Draft a new release on GitHub (go to Releases then Draft a new release).
+ 10. Draft a new release on GitHub (go to Code -> Releases then Draft a new release).
 
  11. Merge master into develop.
 
