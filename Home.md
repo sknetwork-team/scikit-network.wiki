@@ -1,4 +1,4 @@
-*scikit-network* is an open-source python package maintained by [Télécom Paris](https://www.telecom-paris.fr/en/home), [Institut Polytechnique de Paris] (https://www.ip-paris.fr/en)
+*scikit-network* is an open-source python package maintained by [Télécom Paris](https://www.telecom-paris.fr/en/home), [Institut Polytechnique de Paris](https://www.ip-paris.fr/en)
 
 This Wiki aims at providing developers with the tools for contributing and maintaining this package.
 
