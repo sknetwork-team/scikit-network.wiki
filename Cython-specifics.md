@@ -9,8 +9,7 @@ When adding or editing `.pyx` files, running Cython and compiling the resulting 
 To do this, type the following in a terminal from the root of the package:
 
 ```
-pip install -r requirements_dev.txt
-pip install -e .
+python setup.py build_ext --inplace
 ```
 
 This requires a compiler installed on your machine (GCC/G++ on Linux/OSX and Visual Studio Tools on Windows).
