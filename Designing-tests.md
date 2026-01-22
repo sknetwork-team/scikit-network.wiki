@@ -1,6 +1,12 @@
-# Setting up doctest with PyCharm
+# Run the tests
 
-To get doctest to work smoothly with PyCharm, have a look at [François Durand's toy package](https://package-helper.readthedocs.io/en/latest/tutorial.html#develop-and-maintain-your-package).
+In a terminal:
+
+```pytest```
+
+To include code in docstrings:
+
+``pytest --doctest-modules``
 
 # Where to test
 Tests serve two distinct purposes in Scikit-network, there are:
