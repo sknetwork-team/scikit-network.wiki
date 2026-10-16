@@ -1,22 +1,20 @@
 Want to contribute to _scikit-network_?
 
-Thank you very much! Every little bit of help is greatly appreciated!
-
 The most straightforward way is to make a [pull request](https://github.com/sknetwork-team/scikit-network/wiki/Make-a-pull-request), be it for fixing a bug or introducing a new feature.
 
 To ensure that the code you wrote fits nicely within the package, here are a few guidelines that you must follow.
 
 ## Find where to put your code
 
-_scikit-network_ is divided into submodules that gather tools for a given task (e.g. clustering, ranking, ...). If you are implementing a new feature, make sure you put your code in the right submodule. If you want to implement a task which you think calls for a new submodule, create the submodule you think is appropriate and we will discuss it upon submitting the pull request.
+_scikit-network_ is divided into modules that gather tools for a given task (like clustering, ranking, ...). If you are implementing a new feature, please make sure your code is in the right module. If you want to implement a task which you think calls for a new module, create the module you think is appropriate and we will discuss it upon submitting the pull request.
 
-If you are implementing tests, please note that the `/tests` folder is not the place where you should put them. Tests are found directly in the submodule they refer to. For instance, tests for `sknetwork.linalg` are located in `/sknetwork/linalg/tests`.
+If you are implementing tests, please note that the `/tests` folder is not the place where you should put them. Tests are found directly in the module they refer to. For instance, tests for `sknetwork.linalg` are located in `/sknetwork/linalg/tests`.
 
 ## Get the right API
 
 _scikit-network_ (mostly) uses a _scikit-learn_-like API. That is, algorithms are objects offering a `fit` method for the data. Look at classes such as `sknetwork.ranking.Katz` if you are unsure how to proceed. Note that the base mixins (e.g. `BaseRanking`) make it possible to derive the `fit_transform` method from a valid object so you do not have to implement it yourself (it thus also makes it possible to somewhat validate your API).
 
-As a general rule of thumb, all objects in a given submodule must offer the same API.
+As a general rule of thumb, all objects in a given module must offer the same API.
 
 ## Make your code usable and readable
 
@@ -40,7 +38,7 @@ Any code must be accompanied by relevant tests (relevance being mostly asserted 
 Look at the Wiki's [*Designing tests* section](https://github.com/sknetwork-team/scikit-network/wiki/Designing-tests) for more information.
 
 In order to check the coverage of your branch, you can either:
- * make a pull request and wait for GitHub Actions and Codecov to process your commit (can be quite long). Then, if your code passed the tests, Codecov should comment in your pull request.
+ * make a pull request and wait for GitHub Actions to process your commit. Then, if your code passed the tests, Codecov should comment in your pull request.
 
  * run `py.test --cov --doctest-modules sknetwork/` in your terminal.
 
