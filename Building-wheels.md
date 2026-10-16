@@ -1,5 +1,0 @@
-Scikit-network depends on Cython which generates C++ files that must be compiled; the wheels (pre-compiled distribution of the package) depend on the platform (essentially which OS and which CPU) and the Python version.
-
-In order to provide wheels to as many users as possible (so as to avoid the need to compile C++ or run Cython before using the package), they need to be built with each desired specifications.
-
-For Linux platforms, MacOS and Windows, we use [CIBuildWheel](https://cibuildwheel.readthedocs.io/en/stable/). It requires a few environment variables and install commands as setup (all in the workflows) as per the documentation.
