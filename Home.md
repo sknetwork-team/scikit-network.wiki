@@ -1,6 +1,6 @@
 Scikit-network is an open-source python package for graph analysis maintained by [Institut Polytechnique de Paris](https://www.ip-paris.fr/en). 
 
-Graphs are represented as [sparse matrices](https://github.com/sknetwork-team/scikit-network/wiki/sparse.csr_matrix-format), using the standard CSR format of Scipy. 
+Graphs are represented as sparse matrices, using the [CSR format](https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csr_matrix.html) of Scipy. 
 
 This Wiki aims at providing developers with the tools for contributing and maintaining this package.
 
