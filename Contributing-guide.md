@@ -6,13 +6,13 @@ To ensure that the code you wrote fits nicely within the package, here are a few
 
 ## Find where to put your code
 
-_scikit-network_ is divided into modules that gather tools for a given task (like clustering, ranking, ...). If you are implementing a new feature, please make sure your code is in the right module. If you want to implement a task which you think calls for a new module, create the module you think is appropriate and we will discuss it upon submitting the pull request.
+Scikit-network is divided into modules that gather tools for a given task (like clustering, ranking, ...). If you are implementing a new feature, please make sure your code is in the right module. If you want to implement a task which you think calls for a new module, create the module you think is appropriate and we will discuss it upon submitting the pull request.
 
 If you are implementing tests, please note that the `/tests` folder is not the place where you should put them. Tests are found directly in the module they refer to. For instance, tests for `sknetwork.linalg` are located in `/sknetwork/linalg/tests`.
 
 ## Get the right API
 
-_scikit-network_ (mostly) uses a _scikit-learn_-like API. That is, algorithms are objects offering a `fit` method for the data. Look at classes such as `sknetwork.ranking.Katz` if you are unsure how to proceed. Note that the base mixins (e.g. `BaseRanking`) make it possible to derive the `fit_transform` method from a valid object so you do not have to implement it yourself (it thus also makes it possible to somewhat validate your API).
+Scikit-network (mostly) uses a Scikit-learn-like API. That is, algorithms are objects offering a `fit` method for the data. Look at classes such as `sknetwork.ranking.Katz` if you are unsure how to proceed. Note that the base mixins (e.g. `BaseRanking`) make it possible to derive the `fit_transform` method from a valid object so you do not have to implement it yourself (it thus also makes it possible to somewhat validate your API).
 
 As a general rule of thumb, all objects in a given module must offer the same API.
 
