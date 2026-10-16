@@ -9,7 +9,7 @@ When adding or editing `.pyx` files, running Cython and compiling the resulting 
 To do this, type the following in a terminal from the root of the package:
 
 ```
-python setup.py develop
+pip install .
 ```
 
 This requires a compiler installed on your machine (GCC/G++ on Linux/OSX and Visual Studio Tools on Windows).
