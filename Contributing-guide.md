@@ -1,4 +1,4 @@
-Want to contribute to _scikit-network_?
+Want to contribute to Scikit-network?
 
 The most straightforward way is to make a [pull request](https://github.com/sknetwork-team/scikit-network/wiki/Make-a-pull-request), be it for fixing a bug or introducing a new feature.
 
