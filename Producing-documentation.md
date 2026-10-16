@@ -45,12 +45,6 @@ RST files define what is included in the final documentation. In particular:
 
  * non-index RST files should, in turn, be included in an index
 
-## Building the docs
-
-To build the docs from PyCharm see [François Durand's package](https://package-helper.readthedocs.io/en/latest/readme.html#add-a-run-configuration-for-sphinx). Additionally, [PanDoc](https://pandoc.org) is required.
-
-Additionally, you might add the `-E` flag in the options field of your configuration to have PyCharm clean (i.e. remove previous builds) the docs before a new build is started. This prevents issues with toctrees updates.
-
 ## Tips
 
-Should you want to make a table in rST files, we recommend using a table generator (such as [this one](https://www.tablesgenerator.com/text_tables)) as making them manually can be quite a hassle.
+Should you want to make a table in RST files, we recommend using a table generator (such as [this one](https://www.tablesgenerator.com/text_tables)) as making them manually can be quite a hassle.
